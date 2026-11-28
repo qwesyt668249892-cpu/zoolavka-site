@@ -1,0 +1,107 @@
+/* ZooLavka: статьи (стиль как на главной v2) */
+:root{
+  --bg:#FFFFFF; --soft:#F4F7FA; --ink:#16233A; --muted:#6B7A90; --line:#E6EBF1;
+  --orange:#E9772A; --orange-d:#C9601B; --ok:#2F8F5B; --red:#C0392B;
+  --sage:#E6F3EC; --clay:#FFEBDC; --mist:#EAF2FA;
+  --sh:0 1px 2px rgba(22,35,58,.04),0 12px 30px rgba(22,35,58,.07);
+  --font:'Onest',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);font-weight:400;-webkit-font-smoothing:antialiased;line-height:1.65;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px;border-radius:8px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+@media(max-width:560px){.wrap{padding:0 16px}}
+
+/* шапка */
+.bh{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:10}
+.bh-in{display:flex;align-items:center;gap:20px;height:64px}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.02em}
+.logo img{width:34px;height:34px;border-radius:10px}
+.logo b{color:var(--orange)}
+.bnav{display:flex;gap:22px;margin-left:auto;font-weight:600;font-size:15px}
+.bnav a{text-decoration:none;color:var(--muted)}
+.bnav a:hover,.bnav a[aria-current]{color:var(--ink)}
+.bshop{height:40px;display:inline-flex;align-items:center;padding:0 18px;border-radius:999px;background:var(--orange);color:#fff!important;font-weight:700;font-size:14.5px;text-decoration:none}
+@media(max-width:640px){.bnav .hide-m{display:none}.bnav{gap:14px}}
+
+/* крошки */
+.crumbs{font-size:14px;color:var(--muted);padding:22px 0 0}
+.crumbs a{text-decoration:none}.crumbs a:hover{color:var(--ink)}
+
+/* список статей */
+.bhero{padding:26px 0 30px}
+.bhero h1{font-size:clamp(30px,4.4vw,46px);line-height:1.1;font-weight:800;letter-spacing:-.025em}
+.bhero p{color:var(--muted);font-size:18px;margin-top:10px;max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;padding-bottom:60px}
+.card{display:flex;flex-direction:column;gap:10px;padding:24px;border:1px solid var(--line);border-radius:20px;text-decoration:none;background:#fff;transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:var(--sh);transform:translateY(-2px)}
+.card .tag{align-self:flex-start;font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--clay);color:var(--orange-d)}
+.card h2{font-size:21px;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+.card p{color:var(--muted);font-size:15.5px}
+.card .more{margin-top:auto;font-weight:700;color:var(--orange-d);font-size:15px}
+
+/* статья */
+.art{max-width:740px;margin:0 auto;padding:18px 0 40px}
+.art h1{font-size:clamp(28px,4.2vw,42px);line-height:1.12;font-weight:800;letter-spacing:-.025em;margin-top:6px}
+.meta{color:var(--muted);font-size:14.5px;margin-top:12px}
+.lead{font-size:19px;margin-top:20px;color:#2A3850}
+.art h2{font-size:clamp(22px,2.8vw,28px);line-height:1.2;font-weight:800;letter-spacing:-.015em;margin:40px 0 12px}
+.art h3{font-size:19px;font-weight:700;margin:24px 0 8px}
+.art p{font-size:17.5px;margin-top:14px}
+.art ul,.art ol{font-size:17.5px;margin-top:12px;padding-left:22px}
+.art li{margin-top:7px}
+.art strong{font-weight:700}
+.toc{background:var(--soft);border-radius:16px;padding:18px 22px;margin-top:26px}
+.toc b{display:block;font-size:15px;margin-bottom:4px}
+.toc ol{font-size:16px;margin-top:4px}
+.toc a{text-decoration:none;color:var(--ink)}.toc a:hover{color:var(--orange-d)}
+
+/* план по дням */
+.plan{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}
+.day{border:1px solid var(--line);border-radius:16px;padding:14px;background:#fff}
+.day .d{font-size:13px;color:var(--muted);font-weight:600}
+.day .bar{height:8px;border-radius:99px;background:var(--line);margin:10px 0 8px;overflow:hidden}
+.day .bar i{display:block;height:100%;background:var(--orange);border-radius:99px}
+.day .v{font-size:15px;font-weight:700;line-height:1.35}
+.day .v span{display:block;font-weight:500;color:var(--muted);font-size:14px}
+@media(max-width:640px){.plan{grid-template-columns:1fr 1fr}}
+
+.note{border-radius:16px;padding:16px 20px;margin-top:20px;font-size:16.5px}
+.note.ok{background:var(--sage)}
+.note.warn{background:#FDECEA}
+.note.info{background:var(--mist)}
+.note b{display:block;margin-bottom:4px}
+
+/* блок товара */
+.prod{display:flex;gap:20px;align-items:center;border:1px solid var(--line);border-radius:20px;padding:20px;margin-top:30px;background:linear-gradient(135deg,#fff 0%,var(--soft) 100%)}
+.prod img{width:120px;height:120px;object-fit:contain;flex:none}
+.prod .pt{font-size:13px;font-weight:700;color:var(--orange-d);text-transform:uppercase;letter-spacing:.05em}
+.prod h3{margin:4px 0 4px;font-size:19px}
+.prod p{margin:0;font-size:15.5px;color:var(--muted)}
+.prod .price{font-weight:800;font-size:18px;margin-top:8px;color:var(--ink)}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.btn{height:42px;display:inline-flex;align-items:center;padding:0 18px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none}
+.btn.o{background:var(--orange);color:#fff}.btn.o:hover{background:var(--orange-d)}
+.btn.g{border:1.5px solid var(--line);background:#fff}
+@media(max-width:560px){.prod{flex-direction:column;text-align:center}.btns{justify-content:center}}
+
+/* FAQ */
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{font-weight:700;font-size:17.5px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";color:var(--orange);font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq summary::-webkit-details-marker{display:none}
+.faq details p{margin-top:8px;font-size:16.5px}
+
+/* читать ещё */
+.also{border-top:1px solid var(--line);margin-top:44px;padding-top:24px}
+.also h2{margin-top:0}
+.also a{font-weight:600;color:var(--orange-d)}
+
+footer{background:var(--soft);padding:28px 0;font-size:14px;color:var(--muted)}
+footer .fb{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
+footer .logo{font-size:17px;color:var(--ink)}
+footer a{text-decoration:none}
