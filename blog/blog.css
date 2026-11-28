@@ -119,3 +119,14 @@ footer a{text-decoration:none}
 .cmp ul{font-size:15.5px!important;padding-left:18px!important;margin-top:0!important}
 .cmp li{margin-top:4px!important}
 @media(max-width:600px){.cmp{grid-template-columns:1fr}}
+
+/* разделы блога */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 26px}
+.chip{height:38px;display:inline-flex;align-items:center;gap:6px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:inherit;font-weight:600;font-size:14.5px;color:var(--ink);cursor:pointer;text-decoration:none}
+.chip span{color:var(--muted);font-weight:500}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip[aria-pressed="true"] span{color:#C7D0DD}
+.bsec{margin-bottom:40px}
+.bsec>h2{font-size:24px;font-weight:800;letter-spacing:-.015em;margin-bottom:6px}
+.bsec>p{color:var(--muted);font-size:15.5px;margin-bottom:16px}
+.bsec .grid{padding-bottom:0}

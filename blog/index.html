@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/blog/blog.css?v=5">
+<link rel="stylesheet" href="/blog/blog.css?v=6">
 </head>
 <body>
 
@@ -35,19 +35,36 @@
     <p>Про питание, здоровье и уход за собакой. Простым языком и по делу.</p>
   </section>
 
-  <div class="grid">
-    <a class="card" href="/blog/kak-otuchit-shchenka-tyanut-povodok/">
-      <span class="tag">Воспитание</span>
-      <h2>Как отучить щенка тянуть поводок: 5 простых шагов</h2>
-      <p>Без рывков и криков: пошаговый план, частые ошибки и выбор шлейки.</p>
-      <span class="more">Читать →</span>
-    </a>
+  <nav class="chips" aria-label="Разделы">
+    <a class="chip" href="#vse" data-f="all" aria-pressed="true">Все <span>7</span></a>
+    <a class="chip" href="#myfoodie" data-f="myfoodie" aria-pressed="false">Корма Myfoodie <span>2</span></a>
+    <a class="chip" href="#sravnenie" data-f="sravnenie" aria-pressed="false">Сравнение кормов <span>3</span></a>
+    <a class="chip" href="#pitanie" data-f="pitanie" aria-pressed="false">Питание <span>1</span></a>
+    <a class="chip" href="#vospitanie" data-f="vospitanie" aria-pressed="false">Воспитание и прогулки <span>1</span></a>
+  </nav>
+
+  <section class="bsec" id="myfoodie" data-sec="myfoodie">
+    <h2>Корма Myfoodie</h2>
+    <p>Разбираем составы и помогаем выбрать вкус.</p>
+    <div class="grid">
     <a class="card" href="/blog/kakoj-korm-myfoodie-vybrat/">
       <span class="tag">Myfoodie</span>
       <h2>Какой корм Myfoodie выбрать: оленина, говядина, курица или беззерновой</h2>
       <p>Вся линейка в одном месте: состав, белок, кому подходит и цена.</p>
       <span class="more">Читать →</span>
     </a>
+    <a class="card" href="/blog/myfoodie-olenina-sostav/">
+      <span class="tag">Myfoodie</span>
+      <h2>Корм Myfoodie с олениной: состав, плюсы и минусы, кому подходит</h2>
+      <p>Разбираем состав по пунктам и честно говорим, кому этот корм не подойдёт.</p>
+      <span class="more">Читать →</span>
+    </a>
+    </div>
+  </section>
+  <section class="bsec" id="sravnenie" data-sec="sravnenie">
+    <h2>Сравнение кормов</h2>
+    <p>Myfoodie рядом с популярными марками: состав, белок, цена.</p>
+    <div class="grid">
     <a class="card" href="/blog/myfoodie-ili-royal-canin/">
       <span class="tag">Сравнение</span>
       <h2>Myfoodie или Royal Canin: сравнение состава и цены</h2>
@@ -66,19 +83,32 @@
       <p>Беззерновой Myfoodie против Grandorf и почему к нам переходят с Grandorf.</p>
       <span class="more">Читать →</span>
     </a>
-    <a class="card" href="/blog/myfoodie-olenina-sostav/">
-      <span class="tag">Myfoodie</span>
-      <h2>Корм Myfoodie с олениной: состав, плюсы и минусы, кому подходит</h2>
-      <p>Разбираем состав по пунктам и честно говорим, кому этот корм не подойдёт.</p>
-      <span class="more">Читать →</span>
-    </a>
+    </div>
+  </section>
+  <section class="bsec" id="pitanie" data-sec="pitanie">
+    <h2>Питание</h2>
+    <p>Как кормить, сколько давать и как менять корм.</p>
+    <div class="grid">
     <a class="card" href="/blog/perevod-sobaki-na-novyj-korm/">
       <span class="tag">Питание</span>
       <h2>Как перевести собаку на новый корм без проблем с животом</h2>
       <p>План на 7 дней с пропорциями, признаки, что пора притормозить, и частые ошибки.</p>
       <span class="more">Читать →</span>
     </a>
-  </div>
+    </div>
+  </section>
+  <section class="bsec" id="vospitanie" data-sec="vospitanie">
+    <h2>Воспитание и прогулки</h2>
+    <p>Учим щенка и взрослую собаку без крика и рывков.</p>
+    <div class="grid">
+    <a class="card" href="/blog/kak-otuchit-shchenka-tyanut-povodok/">
+      <span class="tag">Воспитание</span>
+      <h2>Как отучить щенка тянуть поводок: 5 простых шагов</h2>
+      <p>Без рывков и криков: пошаговый план, частые ошибки и выбор шлейки.</p>
+      <span class="more">Читать →</span>
+    </a>
+    </div>
+  </section>
 </main>
 
 <footer><div class="wrap fb">
@@ -89,5 +119,16 @@
   <span>© ZooLavka, 2026</span>
 </div></footer>
 
+<script>
+(function(){
+  var chips=document.querySelectorAll('.chip'), secs=document.querySelectorAll('.bsec');
+  function show(f){
+    secs.forEach(function(x){x.hidden=(f!=='all'&&x.dataset.sec!==f)});
+    chips.forEach(function(c){c.setAttribute('aria-pressed',c.dataset.f===f?'true':'false')});
+  }
+  chips.forEach(function(c){c.addEventListener('click',function(e){e.preventDefault();var f=c.dataset.f;show(f);try{history.replaceState(null,'',f==='all'?location.pathname:'#'+f)}catch(_){}})});
+  var h=location.hash.slice(1); if(h&&document.querySelector('[data-sec="'+h+'"]')) show(h);
+})();
+</script>
 </body>
 </html>
