@@ -110,3 +110,12 @@ footer a{text-decoration:none}
 .ph{margin:26px 0 0}
 .ph img{width:100%;height:auto;max-width:520px;margin:0 auto;border-radius:18px;box-shadow:var(--sh)}
 .ph figcaption{text-align:center;font-size:14px;color:var(--muted);margin-top:10px}
+
+/* сравнение двух кормов */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.cmp>div{border:1px solid var(--line);border-radius:16px;padding:16px;background:#fff}
+.cmp>div.me{border-color:var(--orange);background:#FFF8F2}
+.cmp h4{font-size:16px;font-weight:800;margin-bottom:8px}
+.cmp ul{font-size:15.5px!important;padding-left:18px!important;margin-top:0!important}
+.cmp li{margin-top:4px!important}
+@media(max-width:600px){.cmp{grid-template-columns:1fr}}
