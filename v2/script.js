@@ -766,6 +766,16 @@ window.addEventListener('popstate',()=>{
      if(!wasOpen || nc!==activeCat){ activeCat=nc; renderGrid(); }
 });
 (function openFromHash(){ const id=location.hash.slice(1); const p=PRODUCTS.find(x=>x.id===id); if(p) openProduct(p); })();
+// ссылки из статей: /?add=d3&v=0 сразу кладут товар в корзину
+(function addFromQuery(){
+     try{
+          const q=new URLSearchParams(location.search); const id=q.get('add'); if(!id) return;
+          const p=PRODUCTS.find(x=>x.id===id);
+          if(p && !p.soldout){ const vi=Math.min(Math.max(parseInt(q.get('v')||'0',10)||0,0),(p.variants?p.variants.length-1:0)); addToCart(p, vi, 1); setTimeout(openCart,150); }
+          q.delete('add'); q.delete('v'); const rest=q.toString();
+          history.replaceState(null,'',location.pathname+(rest?'?'+rest:'')+location.hash);
+     }catch(e){}
+})();
 
 (function promoBanner(){
      const bar=document.getElementById('promobar');
