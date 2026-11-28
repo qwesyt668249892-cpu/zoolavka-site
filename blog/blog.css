@@ -105,3 +105,8 @@ footer{background:var(--soft);padding:28px 0;font-size:14px;color:var(--muted)}
 footer .fb{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
 footer .logo{font-size:17px;color:var(--ink)}
 footer a{text-decoration:none}
+
+/* фото в статье */
+.ph{margin:26px 0 0}
+.ph img{width:100%;height:auto;max-width:520px;margin:0 auto;border-radius:18px;box-shadow:var(--sh)}
+.ph figcaption{text-align:center;font-size:14px;color:var(--muted);margin-top:10px}
