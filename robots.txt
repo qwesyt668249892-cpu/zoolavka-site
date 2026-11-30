@@ -1,4 +1,12 @@
 User-agent: *
 Allow: /
+Disallow: /index-old.html
+Disallow: /index (2).html
+Disallow: /index (3).html
+Disallow: /index%20(2).html
+Disallow: /index%20(3).html
+Disallow: /script .html
+Disallow: /script%20.html
+Disallow: /*?add=
 
 Sitemap: https://zoolavka72.ru/sitemap.xml
