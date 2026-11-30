@@ -130,3 +130,10 @@ footer a{text-decoration:none}
 .bsec>h2{font-size:24px;font-weight:800;letter-spacing:-.015em;margin-bottom:6px}
 .bsec>p{color:var(--muted);font-size:15.5px;margin-bottom:16px}
 .bsec .grid{padding-bottom:0}
+
+/* галерея товаров в статье */
+.pgal{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:16px}
+.pgal figure{margin:0;text-align:center}
+.pgal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;border:1px solid var(--line);background:var(--soft)}
+.pgal figcaption{font-size:13.5px;color:var(--muted);margin-top:6px}
+@media(max-width:600px){.pgal{grid-template-columns:repeat(3,1fr)}}
