@@ -1,4 +1,4 @@
-const IMAGES = {"food_beef_gf": "../images/food_beef_gf_t.webp", "food_venison": "../images/food_venison_t.webp", "food_beef2": "../images/food_beef2_t.webp", "food_puppy": "../images/food_puppy_t.webp", "food_probio": "../images/food_probio_t.webp", "food_chicken": "../images/food_chicken_t.webp", "food_ducksalmon": "../images/food_ducksalmon_t.webp", "food_small": "../images/food_small_t.webp", "cat_tuna": "../images/cat_tuna_t.webp", "cat_chicken": "../images/cat_chicken_t.webp", "treat_stick_beef": "../images/treat_stick_beef_t.webp", "treat_stick_chick": "../images/treat_stick_chick_t.webp", "treat_cube_beef": "../images/treat_cube_beef_t.webp", "treat_cube_duck": "../images/treat_cube_duck_t.webp", "vit_multi": "../images/vit_multi_t.webp", "vit_calcium": "../images/vit_calcium_t.webp", "vit_calcium2": "../images/vit_calcium2_t.webp", "vit_multi2": "../images/vit_multi2_t.webp", "bed_black": "../images/bed_black_t.webp", "bed_cream": "../images/bed_cream_t.webp", "bed_yellow": "../images/bed_yellow_t.webp", "bed_green": "../images/bed_green_t.webp", "bed_pink": "../images/bed_pink_t.webp", "bed_grey": "../images/bed_grey2_t.webp", "bed_beige": "../images/bed_beige2_t.webp", "bed_brown": "../images/bed_brown_t.webp", "bed_lavender": "../images/bed_lavender2_t.webp", "bed_blue": "../images/bed_blue_t.webp", "bed_whitepurple": "../images/bed_whitepurple_t.webp", "bed_pinkcat": "../images/bed_pinkcat_t.webp", "acc_carrier": "../images/acc_carrier_t.webp", "acc_waterer": "../images/acc_waterer_t.webp", "pel_a": "../images/pel_a.webp", "pel_b": "../images/pel_b.webp", "pel_c": "../images/pel_c.webp", "pel_d": "../images/pel_d.webp", "pel_e": "../images/pel_e.webp", "treat_cube_beef2": "../images/treat_cube_beef2_t.webp", "logo": "../images/logo.webp", "cat_dog": "../images/cat_dog.webp", "cat_cat": "../images/cat_cat.webp", "cat_treat": "../images/cat_treat.webp", "cat_vit": "../images/cat_vit.webp", "cat_bed": "../images/cat_bed.webp", "cat_pad": "../images/cat_pad.webp", "cat_acc": "../images/cat_acc.webp"};
+const IMAGES = {"food_beef_gf": "../images/food_beef_gf_t.webp", "food_venison": "../images/food_venison_t.webp", "food_beef2": "../images/food_beef2_t.webp", "food_puppy": "../images/food_puppy_t.webp", "food_probio": "../images/food_probio_t.webp", "food_chicken": "../images/food_chicken_t.webp", "food_ducksalmon": "../images/food_ducksalmon_t.webp", "food_small": "../images/food_small_t.webp", "cat_tuna": "../images/cat_tuna_t.webp", "cat_chicken": "../images/cat_chicken_t.webp", "treat_stick_beef": "../images/treat_stick_beef_t.webp", "treat_stick_chick": "../images/treat_stick_chick_t.webp", "treat_cube_beef": "../images/treat_cube_beef_t.webp", "treat_cube_duck": "../images/treat_cube_duck_t.webp", "vit_multi": "../images/vit_multi_t.webp", "vit_calcium": "../images/vit_calcium_t.webp", "vit_calcium2": "../images/vit_calcium2_t.webp", "vit_multi2": "../images/vit_multi2_t.webp", "bed_black": "../images/bed_black_t.webp", "bed_cream": "../images/bed_cream_t.webp", "bed_yellow": "../images/bed_yellow_t.webp", "bed_green": "../images/bed_green_t.webp", "bed_pink": "../images/bed_pink_t.webp", "bed_grey": "../images/bed_grey2_t.webp", "bed_beige": "../images/bed_beige2_t.webp", "bed_brown": "../images/bed_brown_t.webp", "bed_lavender": "../images/bed_lavender2_t.webp", "bed_blue": "../images/bed_blue_t.webp", "bed_whitepurple": "../images/bed_whitepurple_t.webp", "bed_pinkcat": "../images/bed_pinkcat_t.webp", "acc_carrier": "../images/acc_carrier_t.webp", "acc_waterer": "../images/acc_waterer_t.webp", "pel_a": "../images/pel_a.webp", "pel_b": "../images/pel_b.webp", "pel_c": "../images/pel_c.webp", "pel_d": "../images/pel_d.webp", "pel_e": "../images/pel_e.webp", "treat_cube_beef2": "../images/treat_cube_beef2_t.webp", "treat_stick_duck": "../images/treat_stick_duck_t.webp", "logo": "../images/logo.webp", "cat_dog": "../images/cat_dog.webp", "cat_cat": "../images/cat_cat.webp", "cat_treat": "../images/cat_treat.webp", "cat_vit": "../images/cat_vit.webp", "cat_bed": "../images/cat_bed.webp", "cat_pad": "../images/cat_pad.webp", "cat_acc": "../images/cat_acc.webp"};
 const PHONE_WA = "79829195210"; // WhatsApp / телефон
 const TG = "https://t.me/qwesyt66"; // личный чат для заказов
 const VK = "https://vk.me/zoolavka66"; // чат сообщества ВКонтакте
@@ -42,6 +42,7 @@ const PRODUCTS = [
    {id:"c1", cat:"cat", soldout:true, name:"Корм Myfoodie - курица и клюква", desc:"Для взрослых кошек · 1,25 кг", img:"cat_chicken", variants:[{l:"1,25 кг",p:1500}]},
    {id:"t1", cat:"treat", name:"Мясные палочки - говядина и треска", desc:"Global Natural · 360 г", img:"treat_stick_beef", price:700},
    {id:"t2", cat:"treat", name:"Мясные палочки - курица", desc:"Global Natural · 360 г", img:"treat_stick_chick", price:700},
+   {id:"t6", cat:"treat", name:"Утиные палочки", desc:"Global Natural · 360 г", img:"treat_stick_duck", price:700},
    {id:"t3", cat:"treat", name:"Мясные кубики - говядина", desc:"Freeze-dried · для собак и кошек · 100 г", img:"treat_cube_beef", price:500},
    {id:"t4", cat:"treat", name:"Мясные кубики - утка", desc:"Freeze-dried · для собак и кошек · 100 г", img:"treat_cube_duck", price:500},
    {id:"t5", cat:"treat", name:"Мясные кубики с начинкой - говядина", desc:"Аргентинская говядина · 180 г", img:"treat_cube_beef2", price:600},
@@ -148,6 +149,19 @@ const DETAILS = {
             ],
             usage:`Давайте как лакомство, на дрессировке или раскрошите в корм, чтобы разбудить аппетит. Лакомство не заменяет основной корм.`,
             facts:[["Бренд","Myfoodie Freeze-Dried Raw"],["Белок","≥ 70%"],["Вес","100 г"],["Для кого","собаки и кошки"]]
+     },
+     t6: {
+            about:`Вяленые полоски утиного мяса от Myfoodie, линейка Global Natural. Без добавок, собака дольше жуёт, а пачки 360 г хватает надолго.
+
+Подойдут как награда на прогулке, для дрессировки или чтобы занять питомца, пока вы заняты.`,
+            features:[
+                   "Вяленое утиное мясо",
+                   "Без добавок",
+                   "Долго жуются",
+                   "Большая пачка 360 г"
+            ],
+            usage:`Давайте как лакомство, награду на прогулке или поощрение на дрессировке. Лакомство не заменяет основной корм.`,
+            facts:[["Бренд","Myfoodie Global Natural"],["Вес","360 г"],["Для кого","собаки всех пород"]]
      },
      t2: {
             about:`Мясные палочки из курицы от Myfoodie, линейка Global Natural. Курица легко усваивается и подходит собакам любых размеров.
