@@ -1,4 +1,4 @@
-const IMAGES = {"food_beef_gf": "../images/food_beef_gf_t.webp", "food_venison": "../images/food_venison_t.webp", "food_beef2": "../images/food_beef2_t.webp", "food_puppy": "../images/food_puppy_t.webp", "food_probio": "../images/food_probio_t.webp", "food_chicken": "../images/food_chicken_t.webp", "food_ducksalmon": "../images/food_ducksalmon_t.webp", "food_small": "../images/food_small_t.webp", "cat_tuna": "../images/cat_tuna_t.webp", "cat_chicken": "../images/cat_chicken_t.webp", "treat_stick_beef": "../images/treat_stick_beef_t.webp", "treat_stick_chick": "../images/treat_stick_chick_t.webp", "treat_cube_beef": "../images/treat_cube_beef_t.webp", "treat_cube_duck": "../images/treat_cube_duck_t.webp", "vit_multi": "../images/vit_multi_t.webp", "vit_calcium": "../images/vit_calcium_t.webp", "vit_calcium2": "../images/vit_calcium2_t.webp", "vit_multi2": "../images/vit_multi2_t.webp", "bed_black": "../images/bed_black_t.webp", "bed_cream": "../images/bed_cream_t.webp", "bed_yellow": "../images/bed_yellow_t.webp", "bed_green": "../images/bed_green_t.webp", "bed_pink": "../images/bed_pink_t.webp", "bed_grey": "../images/bed_grey2_t.webp", "bed_beige": "../images/bed_beige2_t.webp", "bed_brown": "../images/bed_brown_t.webp", "bed_lavender": "../images/bed_lavender2_t.webp", "bed_blue": "../images/bed_blue_t.webp", "bed_whitepurple": "../images/bed_whitepurple_t.webp", "bed_pinkcat": "../images/bed_pinkcat_t.webp", "acc_carrier": "../images/acc_carrier_t.webp", "acc_waterer": "../images/acc_waterer_t.webp", "pel_a": "../images/pel_a.webp", "pel_b": "../images/pel_b.webp", "pel_c": "../images/pel_c.webp", "pel_d": "../images/pel_d.webp", "pel_e": "../images/pel_e.webp", "treat_cube_beef2": "../images/treat_cube_beef2_t.webp", "treat_stick_duck": "../images/treat_stick_duck_t.webp", "logo": "../images/logo.webp", "cat_dog": "../images/cat_dog.webp", "cat_cat": "../images/cat_cat.webp", "cat_treat": "../images/cat_treat.webp", "cat_vit": "../images/cat_vit.webp", "cat_bed": "../images/cat_bed.webp", "cat_pad": "../images/cat_pad.webp", "cat_acc": "../images/cat_acc.webp"};
+const IMAGES = {"food_beef_gf": "../images/food_beef_gf_t.webp", "food_venison": "../images/food_venison_t.webp", "food_beef2": "../images/food_beef2_t.webp", "food_puppy": "../images/food_puppy_t.webp", "food_probio": "../images/food_probio_t.webp", "food_chicken": "../images/food_chicken_t.webp", "food_ducksalmon": "../images/food_ducksalmon_t.webp", "food_small": "../images/food_small_t.webp", "cat_tuna": "../images/cat_tuna_t.webp", "cat_chicken": "../images/cat_chicken_t.webp", "treat_stick_beef": "../images/treat_stick_beef_t.webp", "treat_stick_chick": "../images/treat_stick_chick_t.webp", "treat_cube_beef": "../images/treat_cube_beef_t.webp", "treat_cube_duck": "../images/treat_cube_duck_t.webp", "vit_multi": "../images/vit_multi_t.webp", "vit_calcium": "../images/vit_calcium_t.webp", "vit_calcium2": "../images/vit_calcium2_t.webp", "vit_multi2": "../images/vit_multi2_t.webp", "bed_black": "../images/bed_black_t.webp", "bed_cream": "../images/bed_cream_t.webp", "bed_yellow": "../images/bed_yellow_t.webp", "bed_green": "../images/bed_green_t.webp", "bed_pink": "../images/bed_pink_t.webp", "bed_grey": "../images/bed_grey2_t.webp", "bed_beige": "../images/bed_beige2_t.webp", "bed_brown": "../images/bed_brown_t.webp", "bed_lavender": "../images/bed_lavender2_t.webp", "bed_blue": "../images/bed_blue_t.webp", "bed_whitepurple": "../images/bed_whitepurple_t.webp", "bed_pinkcat": "../images/bed_pinkcat_t.webp", "acc_carrier": "../images/acc_carrier_t.webp", "acc_waterer": "../images/acc_waterer_t.webp", "pel_a": "../images/pel_a.webp", "pel_b": "../images/pel_b.webp", "pel_c": "../images/pel_c.webp", "pel_d": "../images/pel_d.webp", "pel_e": "../images/pel_e.webp", "treat_cube_beef2": "../images/treat_cube_beef2_t.webp", "treat_stick_duck": "../images/treat_stick_duck_t.webp", "treat_cube_chick": "../images/treat_cube_chick_t.webp", "treat_cube_trout": "../images/treat_cube_trout_t.webp", "logo": "../images/logo.webp", "cat_dog": "../images/cat_dog.webp", "cat_cat": "../images/cat_cat.webp", "cat_treat": "../images/cat_treat.webp", "cat_vit": "../images/cat_vit.webp", "cat_bed": "../images/cat_bed.webp", "cat_pad": "../images/cat_pad.webp", "cat_acc": "../images/cat_acc.webp"};
 const PHONE_WA = "79829195210"; // WhatsApp / телефон
 const TG = "https://t.me/qwesyt66"; // личный чат для заказов
 const VK = "https://vk.me/zoolavka66"; // чат сообщества ВКонтакте
@@ -45,6 +45,8 @@ const PRODUCTS = [
    {id:"t6", cat:"treat", name:"Утиные палочки", desc:"Global Natural · 360 г", img:"treat_stick_duck", price:700},
    {id:"t3", cat:"treat", name:"Мясные кубики - говядина", desc:"Freeze-dried · для собак и кошек · 100 г", img:"treat_cube_beef", price:500},
    {id:"t4", cat:"treat", name:"Мясные кубики - утка", desc:"Freeze-dried · для собак и кошек · 100 г", img:"treat_cube_duck", price:500},
+   {id:"t7", cat:"treat", name:"Мясные кубики - курица", desc:"Freeze-dried · для собак и кошек", img:"treat_cube_chick", price:500},
+   {id:"t8", cat:"treat", name:"Мясные кубики - форель", desc:"Freeze-dried · для собак и кошек", img:"treat_cube_trout", price:500},
    {id:"t5", cat:"treat", name:"Мясные кубики с начинкой - говядина", desc:"Аргентинская говядина · 180 г", img:"treat_cube_beef2", price:600},
    {id:"v1", cat:"vit", name:"Витамины Myfoodie для собак - мультивитамины", desc:"Витамины · 100 г", img:"vit_multi2", price:800},
    {id:"v2", cat:"vit", name:"Витамины Myfoodie для собак - молочный кальций", desc:"Витамины с кальцием · 100 г", img:"vit_calcium2", price:800},
@@ -163,6 +165,32 @@ const DETAILS = {
             usage:`Давайте как лакомство, награду на прогулке или поощрение на дрессировке. Лакомство не заменяет основной корм.`,
             facts:[["Бренд","Myfoodie Global Natural"],["Вес","360 г"],["Для кого","собаки всех пород"]]
      },
+     t7: {
+            about:`Сублимированное сырое мясо Myfoodie для собак и кошек. Мягкая заморозка сохраняет вкус и запах, а питательные вещества легко усваиваются.
+
+Курица с фермы: мягкий вкус, подходит питомцам с чувствительным пищеварением. Кусочки крупные, их удобно ломать.`,
+            features:[
+                   "Белка от 70%",
+                   "Без сахара",
+                   "Мясо, субпродукты, яйцо, витамин Е и таурин",
+                   "Крупные кусочки, легко ломаются"
+            ],
+            usage:`Давайте как лакомство, награду на прогулке или на дрессировке. Лакомство не заменяет основной корм.`,
+            facts:[["Бренд","Myfoodie"],["Белок","≥ 70%"],["Для кого","собаки и кошки"]]
+     },
+     t8: {
+            about:`Сублимированное сырое мясо Myfoodie для собак и кошек. Мягкая заморозка сохраняет вкус и запах, а питательные вещества легко усваиваются.
+
+Российская форель с форелевым жиром: источник омега-кислот для кожи и шерсти. Кусочки крупные, их удобно ломать.`,
+            features:[
+                   "Белка от 70%",
+                   "Омега-кислоты для кожи и шерсти",
+                   "Без сахара",
+                   "Крупные кусочки, легко ломаются"
+            ],
+            usage:`Давайте как лакомство, награду на прогулке или на дрессировке. Лакомство не заменяет основной корм.`,
+            facts:[["Бренд","Myfoodie"],["Белок","≥ 70%"],["Для кого","собаки и кошки"]]
+     },
      t2: {
             about:`Мясные палочки из курицы от Myfoodie, линейка Global Natural. Курица легко усваивается и подходит собакам любых размеров.
 
@@ -191,6 +219,22 @@ const DETAILS = {
      }
 };
 const COMPOSITION = {
+     t7: `🥩 Состав:
+     Куриное мясо (70%): мясо с костями, сердце, печень, желудок, яйцо; витамин E (0,1%), таурин (0,1%)
+     🔬 Пищевая ценность:
+     Белок: ≥ 70%
+     Жир: ≥ 3%
+     Клетчатка: ≤ 4%
+     Зола: ≤ 7%
+     Влага: ≤ 8%`,
+     t8: `🥩 Состав:
+     Форель (40%): мясо, куриное мясо, мясо с костями, сердце, желудок, печень, яйцо, форелевый жир; витамин E (0,1%), таурин (0,1%)
+     🔬 Пищевая ценность:
+     Белок: ≥ 70%
+     Жир: ≥ 3%
+     Клетчатка: ≤ 4%
+     Зола: ≤ 7%
+     Влага: ≤ 8%`,
      t1: `🥩 Состав:
      Замороженная говядина (60%), треска (10%), свежая курица, изолят соевого белка, яичный порошок, злаковая мука, кукурузный крахмал
      🔬 Пищевая ценность:
