@@ -137,3 +137,9 @@ footer a{text-decoration:none}
 .pgal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;border:1px solid var(--line);background:var(--soft)}
 .pgal figcaption{font-size:13.5px;color:var(--muted);margin-top:6px}
 @media(max-width:600px){.pgal{grid-template-columns:repeat(3,1fr)}}
+
+/* таблица */
+.tbl{width:100%;border-collapse:collapse;margin-top:18px;font-size:16.5px}
+.tbl th,.tbl td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{background:var(--soft);font-weight:700;font-size:15px}
+@media(max-width:560px){.tbl{font-size:15.5px}.tbl th,.tbl td{padding:10px 8px}}
