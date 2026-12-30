@@ -151,7 +151,7 @@ header.sc{border-bottom-color:var(--line)}
 .card:hover{transform:translateY(-5px);box-shadow:var(--sh-up)}
 .ph{position:relative;aspect-ratio:1/1;border-radius:18px;display:grid;place-items:center;overflow:hidden;background:var(--sand);cursor:pointer}
 .card:nth-child(4n+2) .ph{background:var(--rose)}.card:nth-child(4n+3) .ph{background:var(--sage)}.card:nth-child(4n+4) .ph{background:var(--mist)}
-.ph img{width:80%;height:80%;object-fit:contain;mix-blend-mode:multiply;transition:transform .6s var(--ease)}
+.ph img{position:absolute;left:10%;top:10%;width:80%;height:80%;object-fit:contain;mix-blend-mode:multiply;transition:transform .6s var(--ease)}
 .card:hover .ph img{transform:scale(1.06)}
 .badge{position:absolute;top:12px;left:12px;z-index:1;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:var(--ink);color:#fff}
 .badge.hot{background:var(--orange)}
